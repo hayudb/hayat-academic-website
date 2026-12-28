@@ -1,0 +1,206 @@
+
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout
+  title="Research | Hayat Dino"
+  description="Research interests and academic focus of Hayat Dino."
+>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ACADEMIC WORK</p>
+      <h1>Research</h1>
+      <p class="subtitle">
+        Exploring computational methods, data-driven approaches, and
+        practical solutions to complex problems.
+      </p>
+    </section>
+
+   
+<section>
+  <h2>Research Profile</h2>
+  <p>
+    My academic background is in Software Engineering, with a PhD
+    specialization in Data Science. My research focuses on computational
+    methods, data-driven approaches, and the analysis of complex systems.
+  </p>
+  <p>
+    My published research spans network science, data mining, machine
+    learning, computational biology, and the application of analytical
+    methods to real-world problems. I am particularly interested in
+    developing computational techniques for discovering patterns,
+    identifying relationships, and extracting meaningful knowledge
+    from complex datasets.
+  </p>
+</section>
+
+<section>
+  <h2>Research Interests</h2>
+  <div class="research-grid">
+    <article>
+      <h3>Network Science and Data Mining</h3>
+      <p>
+        Analysis of complex networks, academic and co-authorship
+        networks, community and motif discovery, influential
+        researcher identification, and network-based knowledge discovery.
+      </p>
+    </article>
+
+    <article>
+      <h3>Machine Learning and Data Science</h3>
+      <p>
+        Data analysis, predictive modelling, computational learning
+        methods, knowledge discovery, and data-driven approaches
+        to complex research problems.
+      </p>
+    </article>
+
+    <article>
+      <h3>Computational Biology and Bioinformatics</h3>
+      <p>
+        Protein–protein interaction networks, protein complex
+        detection, biological network analysis, and computational
+        methods for understanding biological systems.
+      </p>
+    </article>
+
+    <article>
+  <h3>Environmental Sustainability and Energy Economics</h3>
+  <p>
+    Green finance, economic complexity, ecological footprint,
+    renewable energy, technological innovation, environmental
+    economics, and sustainable development.
+  </p>
+</article>
+  </div>
+</section>
+
+
+    <section class="collaboration">
+      <h2>Research Collaboration</h2>
+      <p>
+        I welcome opportunities for academic collaboration, postgraduate
+        research discussions, and interdisciplinary research initiatives.
+      </p>
+      <a href="/contact" class="contact-link">Get in touch →</a>
+    </section>
+  </main>
+</MainLayout>
+
+<style>
+  main {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 25px;
+    color: #263449;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+  }
+
+  .intro {
+    padding: 35px 0;
+    border-bottom: 1px solid #dedfe3;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    color: #a4874d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+  }
+
+  h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #172b4d;
+  }
+
+  h1 {
+    font-size: 46px;
+    margin: 10px 0;
+  }
+
+  h2 {
+    font-size: 27px;
+    margin-bottom: 18px;
+  }
+
+  h3 {
+    font-size: 20px;
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+
+  .subtitle {
+    color: #a4874d;
+    max-width: 750px;
+  }
+
+  section:not(.intro) {
+    margin-bottom: 50px;
+  }
+
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .research-grid article {
+    background: white;
+    padding: 25px;
+    border: 1px solid #e5e8ed;
+    border-top: 3px solid #b89b5e;
+  }
+
+  .research-grid p,
+  .approach-list p {
+    margin-bottom: 0;
+  }
+
+  .approach-list > div {
+    display: flex;
+    gap: 25px;
+    padding: 20px 0;
+    border-bottom: 1px solid #e1e4e9;
+  }
+
+  .number {
+    color: #b89b5e;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+  }
+
+  .collaboration {
+    background: #eef1f5;
+    padding: 35px;
+  }
+
+  .contact-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #172b4d;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .contact-link:hover {
+    color: #a4874d;
+  }
+
+  @media (max-width: 700px) {
+    h1 {
+      font-size: 36px;
+    }
+
+    .research-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .collaboration {
+      padding: 25px;
+    }
+  }
+</style>

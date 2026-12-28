@@ -1,0 +1,952 @@
+
+---
+const name = "Hayat Dino";
+const email = "YOUR_EMAIL@example.com";
+
+const researchAreas = [
+  {
+    number: "01",
+    title: "Software Engineering",
+    description: "Software development methodologies, software quality, architecture, and engineering practices."
+  },
+  {
+    number: "02",
+    title: "Data Science",
+    description: "Data-driven research, analytical methods, predictive modelling, and knowledge discovery."
+  },
+  {
+    number: "03",
+    title: "Applied Machine Learning",
+    description: "Machine learning approaches for solving practical research and real-world problems."
+  }
+];
+
+const experience = [
+  {
+    role: "Research Advisor",
+    institution: "HiLCoE School of Computer Science & Technology",
+    period: "March 2021 – Present",
+    description: "Academic research guidance, postgraduate supervision, and research development."
+  },
+  {
+    role: "PhD in Software Engineering",
+    institution: "Dalian University of Technology, China",
+    period: "2014 – 2020",
+    description: "Doctoral specialization in Data Science."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Academic and research portfolio of Hayat Dino, specializing in Software Engineering and Data Science." />
+    <meta name="author" content={name} />
+    <title>Hayat Dino | Academic & Research Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <nav class="navigation">
+        <a href="#home" class="brand">HD<span>.</span></a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#contact" class="contact-link">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="status-dot"></span>
+            ACADEMIC & RESEARCH PORTFOLIO
+          </div>
+
+          <h1>Hayat <span>Dino</span></h1>
+
+          <h2>Software Engineering · Data Science</h2>
+
+          <p class="hero-description">
+            Researcher, academic, and research advisor with a passion for
+            advancing knowledge through scientific inquiry, data-driven
+            research, and technology.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#research" class="button-primary">Explore My Research ↗</a>
+            <a href="#about" class="button-secondary">About Me</a>
+          </div>
+
+          <div class="hero-details">
+            <div>
+              <strong>PhD</strong>
+              <span>Software Engineering</span>
+            </div>
+            <div>
+              <strong>Research</strong>
+              <span>Data Science</span>
+            </div>
+            <div>
+              <strong>Academic</strong>
+              <span>Research & Teaching</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-aside">
+          <div class="monogram">HD</div>
+          <div class="aside-line"></div>
+          <p>RESEARCH<br />TEACHING<br />INNOVATION</p>
+          <span class="aside-number">01 / 06</span>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading">
+          <span class="section-label">01 — INTRODUCTION</span>
+          <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-lead">
+            <h3>Bridging research, technology, and knowledge.</h3>
+          </div>
+          <div class="about-text">
+            <p>
+              I am a researcher and academic specializing in Software
+              Engineering, with a doctoral background in Data Science.
+              My academic journey has involved research, university teaching,
+              and advising postgraduate students.
+            </p>
+            <p>
+              I am interested in developing rigorous research, applying
+              computational approaches to complex problems, and contributing
+              to the advancement of computer science through teaching and
+              scholarly work.
+            </p>
+            <a href="#experience" class="text-link">Explore my academic background ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section research-section" id="research">
+        <div class="section-heading">
+          <span class="section-label">02 — ACADEMIC INTERESTS</span>
+          <h2>Research <span>Interests</span></h2>
+          <p class="section-intro">
+            Areas of research and scholarly interest.
+          </p>
+        </div>
+
+        <div class="research-grid">
+          {researchAreas.map((area) => (
+            <article class="research-card">
+              <span class="card-number">{area.number}</span>
+              <h3>{area.title}</h3>
+              <p>{area.description}</p>
+              <span class="card-arrow">↗</span>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="section publications-section" id="publications">
+        <div class="section-heading">
+          <span class="section-label">03 — SCHOLARLY CONTRIBUTIONS</span>
+          <h2>Selected <span>Publications</span></h2>
+        </div>
+
+        <div class="publication-placeholder">
+          <div class="publication-icon">01</div>
+          <div>
+            <h3>Research publications</h3>
+            <p>
+              Peer-reviewed journal articles, conference papers, and other
+              scholarly contributions will be presented here, with links
+              to their respective publications and DOIs.
+            </p>
+          </div>
+          <span class="publication-arrow">↗</span>
+        </div>
+
+        <p class="section-note">
+          Full publication list and citation information will be added.
+        </p>
+      </section>
+
+      <section class="section experience-section" id="experience">
+        <div class="section-heading">
+          <span class="section-label">04 — ACADEMIC JOURNEY</span>
+          <h2>Education & <span>Experience</span></h2>
+        </div>
+
+        <div class="timeline">
+          {experience.map((item) => (
+            <article class="timeline-item">
+              <div class="timeline-period">{item.period}</div>
+              <div class="timeline-content">
+                <h3>{item.role}</h3>
+                <h4>{item.institution}</h4>
+                <p>{item.description}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="section teaching-section" id="teaching">
+        <div class="section-heading">
+          <span class="section-label">05 — KNOWLEDGE & MENTORSHIP</span>
+          <h2>Teaching & <span>Supervision</span></h2>
+        </div>
+
+        <div class="teaching-grid">
+          <article>
+            <span class="teaching-number">01</span>
+            <h3>University Teaching</h3>
+            <p>
+              Computer science education, programming, software engineering,
+              and related academic subjects.
+            </p>
+          </article>
+          <article>
+            <span class="teaching-number">02</span>
+            <h3>Research Supervision</h3>
+            <p>
+              Research guidance and academic advising for postgraduate
+              students, including Master's research.
+            </p>
+          </article>
+          <article>
+            <span class="teaching-number">03</span>
+            <h3>Academic Development</h3>
+            <p>
+              Supporting scientific writing, research methodology,
+              and scholarly development.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading">
+          <span class="section-label">06 — RESEARCH IN PRACTICE</span>
+          <h2>Projects & <span>Portfolio</span></h2>
+          <p class="section-intro">
+            Selected research projects, technical work, and data science
+            applications will be showcased here.
+          </p>
+        </div>
+        <div class="project-placeholder">
+          <span>PROJECT PORTFOLIO</span>
+          <p>Research projects and technical demonstrations coming soon.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <span class="section-label">GET IN TOUCH</span>
+        <h2>Let's connect through <span>research.</span></h2>
+        <p>
+          For academic collaboration, research discussions,
+          teaching opportunities, and professional inquiries.
+        </p>
+        <a class="button-light" href={`mailto:${email}`}>Contact Me ↗</a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="#home" class="brand">HD<span>.</span></a>
+      <p>© {new Date().getFullYear()} Hayat Dino. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+	<button id="backToTop" aria-label="Back to top" title="Back to top">
+  ↑
+</button>
+
+<script>
+  const backToTop = document.getElementById("backToTop");
+
+  window.addEventListener("scroll", () => {
+    backToTop?.classList.toggle("visible", window.scrollY > 300);
+  });
+
+  backToTop?.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+</script>
+
+<style>
+  #backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background: #172b4d;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    z-index: 1000;
+  }
+
+  #backToTop.visible {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  #backToTop:hover {
+    background: #b89b5e;
+    transform: translateY(-3px);
+  }
+</style>
+  </body>
+</html>
+
+<style>
+  :root {
+    --navy: #172b49;
+    --navy-light: #243c5b;
+    --gold: #b69a65;
+    --text: #344256;
+    --muted: #778294;
+    --background: #ffffff;
+    --soft: #f5f6f8;
+    --border: #e8ebef;
+    --serif: "Playfair Display", Georgia, serif;
+    --sans: "DM Sans", Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+  }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.7;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .site-header {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border);
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  .navigation {
+    max-width: 1160px;
+    width: calc(100% - 64px);
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .brand {
+    font-family: var(--serif);
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .brand span,
+  .hero h1 span,
+  .section-heading h2 span,
+  .contact-section h2 span {
+    color: var(--gold);
+  }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .nav-links a:hover,
+  .text-link:hover {
+    color: var(--gold);
+  }
+
+  .contact-link {
+    border: 1px solid var(--navy);
+    padding: 9px 17px;
+    color: var(--navy);
+  }
+
+  .hero {
+    background: var(--navy);
+    color: white;
+    min-height: 590px;
+    padding: 95px max(7%, calc((100% - 1120px) / 2));
+    display: grid;
+    grid-template-columns: 1fr 250px;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .eyebrow,
+  .section-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  .eyebrow {
+    color: #d6c39c;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .status-dot {
+    width: 7px;
+    height: 7px;
+    background: #d6c39c;
+    border-radius: 50%;
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(55px, 7vw, 88px);
+    line-height: 1.15;
+    font-weight: 500;
+    margin: 25px 0 10px;
+  }
+
+  .hero h2 {
+    font-size: 16px;
+    font-weight: 500;
+    color: #d7deea;
+    letter-spacing: .5px;
+  }
+
+  .hero-description {
+    max-width: 580px;
+    color: #c2ccda;
+    font-size: 15px;
+    margin: 27px 0;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .button-primary,
+  .button-secondary,
+  .button-light {
+    display: inline-block;
+    padding: 13px 21px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .2s;
+  }
+
+  .button-primary {
+    background: var(--gold);
+    color: var(--navy);
+  }
+
+  .button-primary:hover {
+    background: #d1b987;
+  }
+
+  .button-secondary {
+    border: 1px solid #73829a;
+    color: white;
+  }
+
+  .hero-details {
+    display: flex;
+    gap: 45px;
+    margin-top: 65px;
+    padding-top: 22px;
+    border-top: 1px solid #455771;
+    flex-wrap: wrap;
+  }
+
+  .hero-details div {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-details strong {
+    font-size: 14px;
+    color: #fff;
+  }
+
+  .hero-details span {
+    font-size: 10px;
+    color: #aebacc;
+  }
+
+  .hero-aside {
+    border: 1px solid #52617a;
+    height: 310px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+
+  .monogram {
+    font-family: var(--serif);
+    font-size: 105px;
+    color: #d4c09a;
+    line-height: 1.2;
+  }
+
+  .aside-line {
+    height: 1px;
+    width: 45px;
+    background: var(--gold);
+    margin: 14px;
+  }
+
+  .hero-aside p {
+    color: #c3cbd7;
+    letter-spacing: 3px;
+    font-size: 9px;
+    line-height: 2;
+    text-align: center;
+  }
+
+  .aside-number {
+    position: absolute;
+    bottom: 13px;
+    right: 16px;
+    font-size: 9px;
+    color: #9eacbd;
+  }
+
+  .section {
+    max-width: 1080px;
+    width: calc(100% - 64px);
+    margin: auto;
+    padding: 100px 0;
+  }
+
+  .section-heading {
+    margin-bottom: 45px;
+  }
+
+  .section-label {
+    color: var(--gold);
+  }
+
+  .section-heading h2 {
+    font-family: var(--serif);
+    font-size: clamp(35px, 4vw, 46px);
+    line-height: 1.2;
+    color: var(--navy);
+    font-weight: 500;
+    margin: 12px 0;
+  }
+
+  .section-intro {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .about-section {
+    padding-bottom: 105px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 80px;
+  }
+
+  .about-lead h3 {
+    font-family: var(--serif);
+    font-size: 31px;
+    font-weight: 500;
+    color: var(--navy);
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  .about-text p {
+    color: #667386;
+    font-size: 14px;
+    margin: 0 0 18px;
+  }
+
+  .text-link {
+    display: inline-block;
+    color: var(--navy);
+    font-size: 12px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 4px;
+    margin-top: 10px;
+  }
+
+  .research-section,
+  .experience-section,
+  .projects-section {
+    background: var(--soft);
+    max-width: none;
+    width: 100%;
+    padding-left: max(32px, calc((100% - 1080px) / 2));
+    padding-right: max(32px, calc((100% - 1080px) / 2));
+  }
+
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .research-card {
+    background: #fff;
+    padding: 30px;
+    min-height: 245px;
+    border: 1px solid var(--border);
+    position: relative;
+    transition: transform .2s, box-shadow .2s;
+  }
+
+  .research-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #172b4910;
+  }
+
+  .card-number,
+  .teaching-number {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .research-card h3,
+  .teaching-grid h3 {
+    font-family: var(--serif);
+    color: var(--navy);
+    font-size: 22px;
+    font-weight: 500;
+    margin: 25px 0 12px;
+  }
+
+  .research-card p,
+  .teaching-grid p {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .card-arrow {
+    position: absolute;
+    right: 25px;
+    bottom: 20px;
+    color: var(--gold);
+  }
+
+  .publication-placeholder {
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    padding: 30px;
+    border: 1px solid var(--border);
+  }
+
+  .publication-icon {
+    background: var(--soft);
+    padding: 12px;
+    color: var(--gold);
+    font-size: 12px;
+  }
+
+  .publication-placeholder h3 {
+    color: var(--navy);
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 22px;
+    margin: 0 0 8px;
+  }
+
+  .publication-placeholder p,
+  .section-note {
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .publication-arrow {
+    margin-left: auto;
+    color: var(--gold);
+  }
+
+  .section-note {
+    margin-top: 20px;
+  }
+
+  .timeline {
+    border-left: 1px solid #d8dce3;
+    margin-left: 8px;
+  }
+
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 35px;
+    padding: 0 0 42px 28px;
+    position: relative;
+  }
+
+  .timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 8px;
+    width: 9px;
+    height: 9px;
+    background: var(--gold);
+    border-radius: 50%;
+  }
+
+  .timeline-period {
+    color: var(--gold);
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .timeline-content h3 {
+    color: var(--navy);
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 500;
+    margin: 0 0 5px;
+  }
+
+  .timeline-content h4 {
+    font-size: 13px;
+    margin: 0;
+    font-weight: 600;
+  }
+
+  .timeline-content p {
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  .teaching-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .teaching-grid article {
+    border-top: 1px solid var(--gold);
+    padding-top: 22px;
+  }
+
+  .teaching-grid h3 {
+    margin-top: 15px;
+  }
+
+  .project-placeholder {
+    border: 1px dashed #c8ced8;
+    text-align: center;
+    padding: 55px 20px;
+  }
+
+  .project-placeholder span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--gold);
+    font-weight: 700;
+  }
+
+  .project-placeholder p {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .contact-section {
+    background: var(--navy);
+    padding: 90px 24px;
+    text-align: center;
+    color: white;
+  }
+
+  .contact-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(34px, 5vw, 50px);
+    font-weight: 500;
+    margin: 18px 0;
+  }
+
+  .contact-section p {
+    color: #c1cad8;
+    font-size: 13px;
+    max-width: 530px;
+    margin: 0 auto 28px;
+  }
+
+  .button-light {
+    background: var(--gold);
+    color: var(--navy);
+  }
+
+  .footer {
+    max-width: 1080px;
+    width: calc(100% - 64px);
+    margin: auto;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .footer p,
+  .back-top {
+    color: var(--muted);
+    font-size: 11px;
+  }
+
+  .back-top:hover {
+    color: var(--gold);
+  }
+
+  @media (max-width: 850px) {
+    .navigation {
+      width: calc(100% - 36px);
+      flex-wrap: wrap;
+      padding: 12px 0;
+    }
+
+    .site-header {
+      height: auto;
+      min-height: 78px;
+    }
+
+    .nav-links {
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      font-size: 11px;
+    }
+
+    .hero {
+      grid-template-columns: 1fr 170px;
+      padding: 75px 6%;
+      gap: 30px;
+    }
+
+    .monogram {
+      font-size: 75px;
+    }
+
+    .hero-aside {
+      height: 250px;
+    }
+
+    .about-grid {
+      gap: 35px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .navigation {
+      justify-content: center;
+    }
+
+    .nav-links {
+      justify-content: center;
+      padding-bottom: 8px;
+    }
+
+    .hero {
+      grid-template-columns: 1fr;
+      padding: 65px 25px;
+    }
+
+    .hero-aside {
+      display: none;
+    }
+
+    .hero h1 {
+      font-size: 59px;
+    }
+
+    .hero-details {
+      gap: 25px;
+      margin-top: 45px;
+    }
+
+    .section {
+      width: calc(100% - 42px);
+      padding: 70px 0;
+    }
+
+    .research-section,
+    .experience-section,
+    .projects-section {
+      padding-left: 21px;
+      padding-right: 21px;
+    }
+
+    .about-grid,
+    .research-grid,
+    .teaching-grid {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+
+    .timeline-item {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    .publication-placeholder {
+      padding: 20px;
+      gap: 14px;
+    }
+
+    .footer {
+      width: calc(100% - 36px);
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px 0;
+    }
+  }
+</style>

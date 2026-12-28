@@ -1,0 +1,412 @@
+
+---
+import MainLayout from "../layouts/MainLayout.astro";
+
+const publications = [
+  {
+    year: "2024",
+    title: "Dopcc: Detecting overlapping protein complexes via multi-metrics and co-core attachment method",
+    authors: "W. Wang, X. Meng, J. Xiang, H. D. Bedru, M. Li",
+    venue: "IEEE/ACM Transactions on Computational Biology and Bioinformatics, 21(6)",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:8k81kl-MbHgC"
+  },
+  {
+    year: "2023",
+    title: "CACO: A core-attachment method with cross-species functional ortholog information to detect human protein complexes",
+    authors: "W. Wang, X. Meng, J. Xiang, Y. Shuai, H. D. Bedru, M. Li",
+    venue: "IEEE Journal of Biomedical and Health Informatics, 27(9), 4569–4578",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:0EnyYjriUFMC"
+  },
+  {
+    year: "2023",
+    title: "The role of green finance in mitigating environmental degradation: Empirical evidence and policy implications from complex economies",
+    authors: "U. Numan, B. Ma, M. Sadiq, H. D. Bedru, C. Jiang",
+    venue: "Journal of Cleaner Production, 400, 136693",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:hqOjcs7Dif8C"
+  },
+  {
+    year: "2023",
+    title: "CLARA: Citation and similarity-based author ranking",
+    authors: "H. D. Bedru, C. Zhang, F. Xie, S. Yu, I. Hussain",
+    venue: "Scientometrics, 128(2), 1091–1117",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:Se3iqnhoufwC"
+  },
+  {
+    year: "2023",
+    title: "Role of economic complexity and energy sector in moving towards sustainability in the exporting economies",
+    authors: "U. Numan, B. Ma, M. Aslam, H. D. Bedru, C. Jiang, M. Sadiq",
+    venue: "Energy Strategy Reviews, 45, 101038",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:UebtZRa9Y70C"
+  },
+  {
+    year: "2022",
+    title: "Revisiting the N-shaped environmental Kuznets curve for economic complexity and ecological footprint",
+    authors: "U. Numan, B. Ma, M. S. Meo, H. D. Bedru",
+    venue: "Journal of Cleaner Production, 365, 132642",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:LkGwnXOMwfcC"
+  },
+  {
+    year: "2022",
+    title: "Temporal-spatial analysis of the essentiality of hub proteins in protein-protein interaction networks",
+    authors: "X. Meng, W. Li, J. Xiang, H. D. Bedru, W. Wang, F. X. Wu, M. Li",
+    venue: "IEEE Transactions on Network Science and Engineering, 9(5), 3504–3514",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:roLk4NBRz8UC"
+  },
+  {
+    year: "2022",
+    title: "Corrections to “A Human-in-the-Loop Probabilistic CNN-Fuzzy Logic Framework for Accident Prediction in Vehicular Networks”",
+    authors: "M. Usman, A. C. Chettupally, B. Marapelli, H. D. Bedru, K. Biswas",
+    venue: "IEEE Sensors Journal, 22(10), 10031",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:_FxGoFyzp5QC"
+  },
+  {
+    year: "2021",
+    title: "Understanding serendipity in science: A survey",
+    authors: "Y. Shuo, H. D. Bedru, C. Xinbei, Y. Yuyuan, W. Liangtian, X. Feng",
+    venue: "Data Analysis and Knowledge Discovery (bibliographic details to be verified)",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:WF5omc3nYNoC"
+  },
+  {
+    year: "2020",
+    title: "Tosnet: A topic-based optimal subnetwork identification in academic networks",
+    authors: "H. D. Bedru, W. Zhao, M. Alrashoud, A. Tolba, H. Guo, F. Xia",
+    venue: "IEEE Access, 8, 201015–201027",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:eQOLeE2rZwMC"
+  },
+  {
+    year: "2020",
+    title: "A human-in-the-loop probabilistic CNN-fuzzy logic framework for accident prediction in vehicular networks",
+    authors: "M. Usman, A. Carie, B. Marapelli, H. D. Bedru, K. Biswas",
+    venue: "IEEE Sensors Journal, 21(14), 15496–15503",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:ufrVoPGSRksC"
+  },
+  {
+    year: "2020",
+    title: "Motif discovery in networks: A survey",
+    authors: "S. Yu, Y. Feng, D. Zhang, H. D. Bedru, B. Xu, F. Xia",
+    venue: "Computer Science Review, 37, 100267",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:zYLM7Y9cAGgC"
+  },
+  {
+    year: "2020",
+    title: "Big networks: A survey",
+    authors: "H. D. Bedru, S. Yu, X. Xiao, D. Zhang, L. Wan, H. Guo, F. Xia",
+    venue: "Computer Science Review, 37, 100247",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:IjCSPb-OGe4C"
+  },
+  {
+    year: "2020",
+    title: "Detecting leaders and key members of scientific teams in co-authorship networks",
+    authors: "H. Dino, S. Yu, L. Wan, M. Wang, K. Zhang, H. Guo, I. Hussain",
+    venue: "Computers & Electrical Engineering, 85, 106703",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:Y0pCki6q_DkC"
+  },
+  {
+    year: "2020",
+    title: "DEFINE: Friendship detection based on node enhancement",
+    authors: "H. Pan, T. Guo, H. D. Bedru, Q. Qing, D. Zhang, F. Xia",
+    venue: "Australasian Database Conference, 81–92",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:9yKSN-GCB0IC"
+  },
+  {
+    year: "2019",
+    title: "Cognitive radio assisted WSN with interference aware AODV routing protocol",
+    authors: "A. Carie, M. Li, B. Marapelli, P. Reddy, H. Dino, M. Gohar",
+    venue: "Journal of Ambient Intelligence and Humanized Computing, 10(10), 4033–4042",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:UeHWp8X0CEIC"
+  },
+  {
+    year: "2019",
+    title: "Mining key scholars via collapsed core and truss",
+    authors: "S. Yu, Y. Liu, J. Ren, H. D. Bedru, T. M. Bekele, L. Wan, F. Xia",
+    venue: "2019 IEEE International Conference on Dependable, Autonomic and Secure Computing",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:d1gkVwhDpl0C"
+  },
+  {
+    year: "2019",
+    title: "Science of scientific team science: A survey",
+    authors: "S. Yu, H. D. Bedru, I. Lee, F. Xia",
+    venue: "Computer Science Review, 31, 72–83",
+    url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=LL4AcP4AAAAJ&citation_for_view=LL4AcP4AAAAJ:2osOgNQ5qMEC"
+  }
+];
+
+const years = [...new Set(publications.map((publication) => publication.year))];
+---
+
+<MainLayout
+  title="Publications | Hayat Dino"
+  description="Academic publications and scholarly contributions by Hayat Dino Bedru."
+>
+  <main class="publications-page">
+    <section class="intro">
+      <p class="eyebrow">SCHOLARLY CONTRIBUTIONS</p>
+      <h1>Publications</h1>
+      <p class="subtitle">
+        Research contributions in network science, data science, machine learning,
+        scientometrics, and computational methods.
+      </p>
+      <a
+        class="scholar-link"
+        href="https://scholar.google.com/citations?hl=en&user=LL4AcP4AAAAJ"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Google Scholar Profile ↗
+      </a>
+    </section>
+
+    <section class="research-overview">
+      <h2>Research Interests</h2>
+      <div class="interest-list">
+        <span>Machine Learning</span>
+        <span>Data Mining</span>
+        <span>Network Science</span>
+        <span>Data Science</span>
+      </div>
+    </section>
+
+    <section class="publication-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">RESEARCH OUTPUT</p>
+          <h2>Peer-Reviewed Publications and Research Contributions</h2>
+        </div>
+        <p class="publication-count">{publications.length} records</p>
+      </div>
+
+      {years.map((year) => (
+        <div class="year-group">
+          <h3 class="year-heading">{year}</h3>
+
+          {publications
+            .filter((publication) => publication.year === year)
+            .map((publication) => (
+              <article class="publication">
+                <h4>
+                  <a href={publication.url} target="_blank" rel="noopener noreferrer">
+                    {publication.title}
+                  </a>
+                </h4>
+
+                <p class="authors">{publication.authors}</p>
+                <p class="venue">{publication.venue}</p>
+
+                <a
+                  class="record-link"
+                  href={publication.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Google Scholar record ↗
+                </a>
+              </article>
+            ))}
+        </div>
+      ))}
+    </section>
+
+    <section class="profile-section">
+      <h2>Academic Profile</h2>
+      <p>
+        For the complete and most current publication list, citation information,
+        and scholarly records, visit my Google Scholar profile.
+      </p>
+      <a
+        class="scholar-link"
+        href="https://scholar.google.com/citations?hl=en&user=LL4AcP4AAAAJ"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Hayat Dino Bedru — Google Scholar ↗
+      </a>
+    </section>
+  </main>
+</MainLayout>
+
+<style>
+  .publications-page {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 25px;
+    color: #263449;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+  }
+
+  .intro {
+    padding: 35px 0;
+    border-bottom: 1px solid #dedfe3;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    color: #a4874d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: Georgia, serif;
+    color: #172b4d;
+  }
+
+  h1 {
+    font-size: 46px;
+    margin: 10px 0;
+  }
+
+  h2 {
+    font-size: 27px;
+    margin-bottom: 18px;
+  }
+
+  .subtitle {
+    color: #a4874d;
+    max-width: 750px;
+  }
+
+  .scholar-link {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: #172b4d;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s ease;
+  }
+
+  .scholar-link:hover {
+    background: #a4874d;
+  }
+
+  .research-overview {
+    margin-bottom: 55px;
+  }
+
+  .interest-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .interest-list span {
+    padding: 8px 16px;
+    background: #eef1f5;
+    border: 1px solid #e1e5eb;
+    color: #263449;
+    font-size: 14px;
+  }
+
+  .publication-section {
+    margin-bottom: 55px;
+  }
+
+  .section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px;
+    border-bottom: 1px solid #dedfe3;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+  }
+
+  .section-heading h2 {
+    margin: 5px 0 0;
+  }
+
+  .publication-count {
+    color: #6c7787;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .year-group {
+    margin-bottom: 35px;
+  }
+
+  .year-heading {
+    color: #a4874d;
+    font-size: 23px;
+    margin-bottom: 15px;
+  }
+
+  .publication {
+    padding: 20px 24px;
+    margin-bottom: 14px;
+    background: white;
+    border: 1px solid #e5e8ed;
+    border-left: 3px solid #b89b5e;
+  }
+
+  .publication h4 {
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+  }
+
+  .publication h4 a {
+    color: #172b4d;
+    text-decoration: none;
+  }
+
+  .publication h4 a:hover {
+    color: #a4874d;
+  }
+
+  .authors {
+    font-size: 14px;
+    margin: 5px 0;
+    color: #4d596a;
+  }
+
+  .venue {
+    font-size: 14px;
+    font-style: italic;
+    color: #6c7787;
+    margin: 5px 0 10px;
+  }
+
+  .record-link {
+    color: #a4874d;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  .record-link:hover {
+    text-decoration: underline;
+  }
+
+  .profile-section {
+    background: #eef1f5;
+    padding: 30px;
+    margin-bottom: 50px;
+  }
+
+  @media (max-width: 700px) {
+    h1 {
+      font-size: 36px;
+    }
+
+    .section-heading {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .publication {
+      padding: 18px;
+    }
+
+    .publication h4 {
+      font-size: 17px;
+    }
+  }
+</style>

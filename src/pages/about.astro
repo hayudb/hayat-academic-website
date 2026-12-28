@@ -1,0 +1,161 @@
+
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout
+  title="About Me | Hayat Dino"
+  description="Academic profile, education, research background, and professional experience of Hayat Dino."
+>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">ACADEMIC PROFILE</p>
+      <h1>About Me</h1>
+      <p class="subtitle">
+        Academic researcher in Software Engineering.
+      </p>
+    </section>
+
+    <section>
+      <h2>Professional Profile</h2>
+      <p>
+        I am an academic researcher in Software Engineering, holding a
+        PhD from Dalian University of Technology, China. My research interests span
+        network science, data mining, machine learning, computational
+        biology, and environmental sustainability.
+      </p>
+      <p>
+        My research experience includes developing computational
+        approaches for complex network analysis, knowledge discovery,
+        biological network analysis, and data-driven investigations
+        of environmental and economic sustainability.
+      </p>
+      <p>
+        My academic responsibilities include teaching, postgraduate
+        research supervision, research advising, and supporting
+        students in developing rigorous research skills and
+        independent academic capabilities.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <h3>PhD in Software Engineering</h3>
+        <p class="institution">Dalian University of Technology, China</p>
+        <p>2014–2020 | Specialization: Data Science</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+      <div class="item">
+        <h3>Assistant Professor</h3>
+        <p class="institution">
+          HiLCoE School of Computer Science & Technology, Ethiopia
+        </p>
+        <p>March 2021–Present</p>
+        <ul>
+          <li>Contribute to teaching and academic activities in computer science and related disciplines.</li>
+          <li>Supervise and advise Master's students throughout their research projects.</li>
+          <li>Guide students in research methodology, literature reviews, and academic writing.</li>
+          <li>Support research development, implementation, analysis, and evaluation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Research Interests</h2>
+      <div class="interests">
+        <span>Network Science and Data Mining</span>
+        <span>Machine Learning and Data Science</span>
+        <span>Computational Biology and Bioinformatics</span>
+        <span>Software Engineering and Intelligent Systems</span>
+        <span>Environmental Sustainability and Energy Economics</span>
+      </div>
+    </section>
+  </main>
+</MainLayout>
+
+<style>
+  main {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 25px;
+    color: #263449;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+  }
+
+  .intro {
+    padding: 35px 0;
+    border-bottom: 1px solid #dedfe3;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    color: #a4874d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+  }
+
+  h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #172b4d;
+  }
+
+  h1 {
+    font-size: 46px;
+    margin: 10px 0;
+  }
+
+  h2 {
+    font-size: 27px;
+    margin-bottom: 18px;
+  }
+
+  h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+  }
+
+  .subtitle, .institution {
+    color: #a4874d;
+  }
+
+  section:not(.intro) {
+    margin-bottom: 45px;
+  }
+
+  .item {
+    padding: 20px 25px;
+    background: white;
+    border-left: 3px solid #b89b5e;
+    margin-bottom: 20px;
+  }
+
+  .item p {
+    margin: 5px 0;
+  }
+
+  .interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .interests span {
+    background: white;
+    border: 1px solid #e1e4e9;
+    padding: 9px 16px;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  @media (max-width: 700px) {
+    h1 {
+      font-size: 36px;
+    }
+  }
+</style>

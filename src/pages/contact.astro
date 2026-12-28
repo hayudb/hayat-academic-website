@@ -1,0 +1,149 @@
+
+---
+import MainLayout from "../layouts/MainLayout.astro";
+---
+
+<MainLayout
+  title="Contact | Hayat Dino"
+  description="Contact Hayat Dino for academic and research collaboration."
+>
+  <main class="contact-page">
+    <section class="intro">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h1>Contact</h1>
+      <p class="subtitle">
+        For academic inquiries, research collaboration, and professional opportunities.
+      </p>
+    </section>
+
+    <section class="contact-content">
+      <div class="contact-info">
+        <h2>Professional Inquiries</h2>
+        <p>
+          I welcome communication regarding academic collaboration,
+          research discussions, postgraduate research, and professional
+          opportunities in Software Engineering and Data Science.
+        </p>
+
+        <div class="contact-item">
+          <span class="label">EMAIL</span>
+          <p>YOUR_EMAIL@example.com</p>
+        </div>
+
+        <div class="contact-item">
+          <span class="label">LOCATION</span>
+          <p>Ethiopia</p>
+        </div>
+
+        <div class="contact-item">
+          <span class="label">ACADEMIC AFFILIATION</span>
+          <p>HiLCoE School of Computer Science & Technology</p>
+        </div>
+      </div>
+
+      <div class="contact-note">
+        <h2>Areas of Interest</h2>
+        <ul>
+          <li>Research collaboration</li>
+          <li>Academic and research supervision</li>
+          <li>Software Engineering</li>
+          <li>Data Science and Machine Learning</li>
+          <li>Academic teaching opportunities</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</MainLayout>
+
+<style>
+  .contact-page {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 25px;
+    color: #263449;
+    line-height: 1.8;
+  }
+
+  .intro {
+    padding: 35px 0;
+    border-bottom: 1px solid #dedfe3;
+    margin-bottom: 40px;
+  }
+
+  .eyebrow {
+    color: #a4874d;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+  }
+
+  .intro h1,
+  .contact-content h2 {
+    font-family: Georgia, serif;
+    color: #172b4d;
+  }
+
+  .intro h1 {
+    font-size: 46px;
+    margin: 10px 0;
+  }
+
+  .contact-content h2 {
+    font-size: 26px;
+    margin-top: 0;
+  }
+
+  .subtitle {
+    color: #a4874d;
+  }
+
+  .contact-content {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  .contact-info,
+  .contact-note {
+    background: white;
+    padding: 30px;
+    border: 1px solid #e5e8ed;
+  }
+
+  .contact-note {
+    background: #eef1f5;
+  }
+
+  .contact-item {
+    margin-top: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e5e8ed;
+  }
+
+  .label {
+    color: #a4874d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+  }
+
+  .contact-item p {
+    margin: 5px 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-note li {
+    margin-bottom: 12px;
+  }
+
+  @media (max-width: 700px) {
+    .intro h1 {
+      font-size: 36px;
+    }
+
+    .contact-content {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
